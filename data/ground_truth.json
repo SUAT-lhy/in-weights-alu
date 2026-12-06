@@ -1,0 +1,450 @@
+[
+  {
+    "id": "A00",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:1 H:0 I: & J: ! K: ! L: ! =",
+    "answer_hex": "0",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:1 H:0 I: & J: ! K: ! L: | =",
+    "counterfactual_hex": "6"
+  },
+  {
+    "id": "A01",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:1 H:1 I: + J: ^ K: ! L: ! =",
+    "answer_hex": "1",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:1 H:1 I: + J: ^ K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A02",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:0 H:0 I: + J: ~ K: ~ L: & =",
+    "answer_hex": "2",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:0 H:0 I: + J: ~ K: ~ L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "A03",
+    "isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:0 H:0 I: | J: | K: & L: ! =",
+    "answer_hex": "3",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:0 H:0 I: | J: | K: & L: ^ =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A04",
+    "isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:0 G:1 H:1 I: + J: & K: ! L: ! =",
+    "answer_hex": "4",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:0 G:1 H:1 I: + J: & K: ! L: | =",
+    "counterfactual_hex": "D"
+  },
+  {
+    "id": "A05",
+    "isa": "CALC: A:0 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: & J: + K: ~ L: ! =",
+    "answer_hex": "5",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: & J: + K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A06",
+    "isa": "CALC: A:1 B:1 C:1 D:0 E:0 F:1 G:1 H:0 I: & J: & K: ^ L: + =",
+    "answer_hex": "6",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:0 E:0 F:1 G:1 H:0 I: & J: & K: ^ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A07",
+    "isa": "CALC: A:0 B:0 C:1 D:1 E:1 F:1 G:0 H:1 I: ^ J: ! K: ! L: ! =",
+    "answer_hex": "7",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:1 E:1 F:1 G:0 H:1 I: ^ J: ! K: ! L: & =",
+    "counterfactual_hex": "3"
+  },
+  {
+    "id": "A08",
+    "isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:1 G:1 H:0 I: ~ J: & K: ~ L: ! =",
+    "answer_hex": "8",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:1 G:1 H:0 I: ~ J: & K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A09",
+    "isa": "CALC: A:1 B:1 C:1 D:1 E:0 F:1 G:1 H:0 I: ^ J: + K: & L: ~ =",
+    "answer_hex": "9",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:1 E:0 F:1 G:1 H:0 I: ^ J: + K: & L: & =",
+    "counterfactual_hex": "6"
+  },
+  {
+    "id": "A10",
+    "isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:0 H:0 I: + J: ! K: ! L: ! =",
+    "answer_hex": "A",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:0 H:0 I: + J: ! K: ! L: & =",
+    "counterfactual_hex": "2"
+  },
+  {
+    "id": "A11",
+    "isa": "CALC: A:1 B:1 C:0 D:1 E:0 F:1 G:1 H:0 I: | J: + K: ~ L: ! =",
+    "answer_hex": "B",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:1 E:0 F:1 G:1 H:0 I: | J: + K: ~ L: & =",
+    "counterfactual_hex": "2"
+  },
+  {
+    "id": "A12",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:1 G:0 H:0 I: | J: ~ K: ! L: ! =",
+    "answer_hex": "C",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:1 G:0 H:0 I: | J: ~ K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A13",
+    "isa": "CALC: A:1 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: & J: | K: ! L: ! =",
+    "answer_hex": "D",
+    "counterfactual_isa": "CALC: A:1 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: & J: | K: ! L: ^ =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A14",
+    "isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:0 G:0 H:0 I: | J: ~ K: ! L: ! =",
+    "answer_hex": "E",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:0 G:0 H:0 I: | J: ~ K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "A15",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:0 H:0 I: ~ J: ! K: ! L: ! =",
+    "answer_hex": "F",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:0 H:0 I: ~ J: ! K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B00",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:0 G:0 H:1 I: ^ J: ^ K: & L: ! =",
+    "answer_hex": "0",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:0 G:0 H:1 I: ^ J: ^ K: & L: | =",
+    "counterfactual_hex": "8"
+  },
+  {
+    "id": "B01",
+    "isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:1 G:1 H:0 I: & J: + K: & L: ! =",
+    "answer_hex": "1",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:1 G:1 H:0 I: & J: + K: & L: | =",
+    "counterfactual_hex": "7"
+  },
+  {
+    "id": "B02",
+    "isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:0 G:0 H:1 I: | J: ^ K: ! L: ! =",
+    "answer_hex": "2",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:0 G:0 H:1 I: | J: ^ K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B03",
+    "isa": "CALC: A:1 B:0 C:1 D:1 E:0 F:0 G:1 H:1 I: + J: ~ K: + L: ! =",
+    "answer_hex": "3",
+    "counterfactual_isa": "CALC: A:1 B:0 C:1 D:1 E:0 F:0 G:1 H:1 I: + J: ~ K: + L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B04",
+    "isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:1 G:1 H:1 I: & J: ~ K: + L: ! =",
+    "answer_hex": "4",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:1 G:1 H:1 I: & J: ~ K: + L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "B05",
+    "isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:0 G:1 H:0 I: | J: ^ K: | L: ! =",
+    "answer_hex": "5",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:0 G:1 H:0 I: | J: ^ K: | L: ^ =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B06",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:1 F:1 G:1 H:1 I: + J: + K: & L: ! =",
+    "answer_hex": "6",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:1 F:1 G:1 H:1 I: + J: + K: & L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "B07",
+    "isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:0 G:1 H:1 I: ~ J: ~ K: + L: ! =",
+    "answer_hex": "7",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:1 E:1 F:0 G:1 H:1 I: ~ J: ~ K: + L: & =",
+    "counterfactual_hex": "5"
+  },
+  {
+    "id": "B08",
+    "isa": "CALC: A:1 B:1 C:0 D:0 E:0 F:0 G:0 H:1 I: ^ J: ^ K: ^ L: & =",
+    "answer_hex": "8",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:0 E:0 F:0 G:0 H:1 I: ^ J: ^ K: ^ L: | =",
+    "counterfactual_hex": "B"
+  },
+  {
+    "id": "B09",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:0 H:0 I: ^ J: | K: ^ L: + =",
+    "answer_hex": "9",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:0 H:0 I: ^ J: | K: ^ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B10",
+    "isa": "CALC: A:0 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: ^ J: | K: ! L: ! =",
+    "answer_hex": "A",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: ^ J: | K: ! L: ^ =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B11",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:1 H:0 I: ~ J: ~ K: ! L: ! =",
+    "answer_hex": "B",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:1 H:0 I: ~ J: ~ K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B12",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:1 G:1 H:0 I: + J: ~ K: & L: + =",
+    "answer_hex": "C",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:1 G:1 H:0 I: + J: ~ K: & L: & =",
+    "counterfactual_hex": "6"
+  },
+  {
+    "id": "B13",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:1 H:1 I: & J: | K: ! L: ! =",
+    "answer_hex": "D",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:1 H:1 I: & J: | K: ! L: ^ =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "B14",
+    "isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:1 H:1 I: ~ J: + K: | L: + =",
+    "answer_hex": "E",
+    "counterfactual_isa": "CALC: A:1 B:1 C:1 D:0 E:1 F:1 G:1 H:1 I: ~ J: + K: | L: & =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "B15",
+    "isa": "CALC: A:1 B:1 C:0 D:1 E:0 F:1 G:0 H:0 I: & J: + K: ~ L: ! =",
+    "answer_hex": "F",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:1 E:0 F:1 G:0 H:0 I: & J: + K: ~ L: & =",
+    "counterfactual_hex": "2"
+  },
+  {
+    "id": "C00",
+    "isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:1 H:0 I: ~ J: ! K: + L: ! =",
+    "answer_hex": "0",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:1 H:0 I: ~ J: ! K: + L: | =",
+    "counterfactual_hex": "5"
+  },
+  {
+    "id": "C01",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:0 G:1 H:1 I: ^ J: + K: ^ L: ! =",
+    "answer_hex": "1",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:0 G:1 H:1 I: ^ J: + K: ^ L: | =",
+    "counterfactual_hex": "D"
+  },
+  {
+    "id": "C02",
+    "isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:0 G:0 H:1 I: + J: | K: + L: ! =",
+    "answer_hex": "2",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:0 E:1 F:0 G:0 H:1 I: + J: | K: + L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C03",
+    "isa": "CALC: A:0 B:0 C:1 D:0 E:0 F:0 G:1 H:1 I: ! J: | K: ~ L: ! =",
+    "answer_hex": "3",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:0 E:0 F:0 G:1 H:1 I: ! J: | K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C04",
+    "isa": "CALC: A:0 B:0 C:1 D:1 E:0 F:1 G:0 H:0 I: | J: ! K: & L: + =",
+    "answer_hex": "4",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:1 E:0 F:1 G:0 H:0 I: | J: ! K: & L: & =",
+    "counterfactual_hex": "2"
+  },
+  {
+    "id": "C05",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:0 G:1 H:0 I: + J: ! K: | L: & =",
+    "answer_hex": "5",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:1 F:0 G:1 H:0 I: + J: ! K: | L: | =",
+    "counterfactual_hex": "7"
+  },
+  {
+    "id": "C06",
+    "isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: ^ J: ~ K: ~ L: ~ =",
+    "answer_hex": "6",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: ^ J: ~ K: ~ L: & =",
+    "counterfactual_hex": "9"
+  },
+  {
+    "id": "C07",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:1 F:0 G:1 H:1 I: ^ J: | K: + L: ~ =",
+    "answer_hex": "7",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:1 F:0 G:1 H:1 I: ^ J: | K: + L: & =",
+    "counterfactual_hex": "8"
+  },
+  {
+    "id": "C08",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:0 H:0 I: ^ J: + K: ! L: ! =",
+    "answer_hex": "8",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:0 G:0 H:0 I: ^ J: + K: ! L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C09",
+    "isa": "CALC: A:0 B:1 C:1 D:0 E:1 F:1 G:0 H:1 I: ^ J: & K: & L: & =",
+    "answer_hex": "9",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:0 E:1 F:1 G:0 H:1 I: ^ J: & K: & L: | =",
+    "counterfactual_hex": "B"
+  },
+  {
+    "id": "C10",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:1 F:0 G:1 H:0 I: ! J: ! K: ^ L: ~ =",
+    "answer_hex": "A",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:1 F:0 G:1 H:0 I: ! J: ! K: ^ L: & =",
+    "counterfactual_hex": "5"
+  },
+  {
+    "id": "C11",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:0 I: ^ J: ! K: ~ L: ! =",
+    "answer_hex": "B",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:0 I: ^ J: ! K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C12",
+    "isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: + J: ! K: ! L: ^ =",
+    "answer_hex": "C",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:0 G:1 H:1 I: + J: ! K: ! L: & =",
+    "counterfactual_hex": "1"
+  },
+  {
+    "id": "C13",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:1 H:1 I: | J: ^ K: & L: + =",
+    "answer_hex": "D",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:1 F:0 G:1 H:1 I: | J: ^ K: & L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C14",
+    "isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:1 G:0 H:0 I: ^ J: + K: | L: ! =",
+    "answer_hex": "E",
+    "counterfactual_isa": "CALC: A:0 B:0 C:0 D:1 E:0 F:1 G:0 H:0 I: ^ J: + K: | L: & =",
+    "counterfactual_hex": "2"
+  },
+  {
+    "id": "C15",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:1 H:0 I: + J: | K: ^ L: ^ =",
+    "answer_hex": "F",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:1 H:0 I: + J: | K: ^ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C16",
+    "isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:0 H:1 I: | J: + K: ! L: & =",
+    "answer_hex": "0",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:1 E:0 F:1 G:0 H:1 I: | J: + K: ! L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "C17",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:1 F:0 G:1 H:1 I: ! J: ^ K: ^ L: ! =",
+    "answer_hex": "1",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:1 F:0 G:1 H:1 I: ! J: ^ K: ^ L: | =",
+    "counterfactual_hex": "D"
+  },
+  {
+    "id": "C18",
+    "isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:1 G:0 H:0 I: ~ J: + K: + L: ! =",
+    "answer_hex": "2",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:1 G:0 H:0 I: ~ J: + K: + L: | =",
+    "counterfactual_hex": "3"
+  },
+  {
+    "id": "C19",
+    "isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:1 G:0 H:0 I: & J: ^ K: ~ L: & =",
+    "answer_hex": "3",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:1 E:1 F:1 G:0 H:0 I: & J: ^ K: ~ L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "C20",
+    "isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:1 G:1 H:0 I: + J: ^ K: ! L: & =",
+    "answer_hex": "4",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:0 E:1 F:1 G:1 H:0 I: + J: ^ K: ! L: | =",
+    "counterfactual_hex": "F"
+  },
+  {
+    "id": "C21",
+    "isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: ^ J: ! K: ~ L: ! =",
+    "answer_hex": "5",
+    "counterfactual_isa": "CALC: A:1 B:0 C:0 D:0 E:0 F:1 G:0 H:1 I: ^ J: ! K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C22",
+    "isa": "CALC: A:1 B:1 C:0 D:0 E:1 F:1 G:0 H:0 I: & J: & K: | L: + =",
+    "answer_hex": "6",
+    "counterfactual_isa": "CALC: A:1 B:1 C:0 D:0 E:1 F:1 G:0 H:0 I: & J: & K: | L: & =",
+    "counterfactual_hex": "3"
+  },
+  {
+    "id": "C23",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:1 I: | J: + K: ~ L: ! =",
+    "answer_hex": "7",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:1 I: | J: + K: ~ L: & =",
+    "counterfactual_hex": "4"
+  },
+  {
+    "id": "C24",
+    "isa": "CALC: A:0 B:0 C:1 D:1 E:0 F:1 G:1 H:1 I: & J: + K: ! L: + =",
+    "answer_hex": "8",
+    "counterfactual_isa": "CALC: A:0 B:0 C:1 D:1 E:0 F:1 G:1 H:1 I: & J: + K: ! L: & =",
+    "counterfactual_hex": "A"
+  },
+  {
+    "id": "C25",
+    "isa": "CALC: A:1 B:0 C:1 D:1 E:0 F:1 G:1 H:1 I: + J: + K: ~ L: ~ =",
+    "answer_hex": "9",
+    "counterfactual_isa": "CALC: A:1 B:0 C:1 D:1 E:0 F:1 G:1 H:1 I: + J: + K: ~ L: & =",
+    "counterfactual_hex": "6"
+  },
+  {
+    "id": "C26",
+    "isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:1 H:0 I: | J: & K: ~ L: ! =",
+    "answer_hex": "A",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:1 H:0 I: | J: & K: ~ L: & =",
+    "counterfactual_hex": "0"
+  },
+  {
+    "id": "C27",
+    "isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:0 I: + J: ^ K: | L: ~ =",
+    "answer_hex": "B",
+    "counterfactual_isa": "CALC: A:0 B:1 C:0 D:0 E:0 F:0 G:1 H:0 I: + J: ^ K: | L: & =",
+    "counterfactual_hex": "4"
+  },
+  {
+    "id": "C28",
+    "isa": "CALC: A:0 B:1 C:1 D:0 E:0 F:0 G:1 H:1 I: & J: ^ K: & L: | =",
+    "answer_hex": "C",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:0 E:0 F:0 G:1 H:1 I: & J: ^ K: & L: & =",
+    "counterfactual_hex": "8"
+  },
+  {
+    "id": "C29",
+    "isa": "CALC: A:0 B:1 C:1 D:1 E:0 F:1 G:1 H:1 I: ^ J: ~ K: + L: ! =",
+    "answer_hex": "D",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:1 E:0 F:1 G:1 H:1 I: ^ J: ~ K: + L: & =",
+    "counterfactual_hex": "C"
+  },
+  {
+    "id": "C30",
+    "isa": "CALC: A:0 B:1 C:1 D:0 E:0 F:0 G:0 H:1 I: ! J: | K: | L: ! =",
+    "answer_hex": "E",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:0 E:0 F:0 G:0 H:1 I: ! J: | K: | L: & =",
+    "counterfactual_hex": "8"
+  },
+  {
+    "id": "C31",
+    "isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:0 H:0 I: + J: ^ K: ^ L: | =",
+    "answer_hex": "F",
+    "counterfactual_isa": "CALC: A:0 B:1 C:1 D:1 E:1 F:0 G:0 H:0 I: + J: ^ K: ^ L: & =",
+    "counterfactual_hex": "1"
+  }
+]
