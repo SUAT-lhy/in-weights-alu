@@ -1,0 +1,4 @@
+In-Weights ALU
+Derived model: Qwen/Qwen3.5-27B, Qwen Team, Apache License 2.0.
+This distribution contains a parameter-edited text-only derivative.
+Compiler and restoration source are not distributed.

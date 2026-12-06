@@ -1,0 +1,6 @@
+run_*/
+ckpt/
+*.safetensors
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,12 @@
+{
+  "verification": "native clean reload of exported checkpoint",
+  "exact_compilation": 54,
+  "final_answer": 57,
+  "cases": 64,
+  "standalone_correct": 1536,
+  "standalone_cases": 1536,
+  "compiler_source_included": false,
+  "new_checkpoint_copies_saved": 1,
+  "model_type": "Qwen3_5ForCausalLM",
+  "dtype": "bfloat16"
+}

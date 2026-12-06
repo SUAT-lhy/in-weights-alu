@@ -1,0 +1,20 @@
+{
+  "prepared": "2026-12-04",
+  "github_repository": "SUAT-lhy/in-weights-alu",
+  "huggingface_repository": "suat-lhy/in-weights-alu-27b",
+  "compiler_source_included": false,
+  "checkpoint_export": "saved once, native clean reload verified",
+  "public_eval_validation": {
+    "exact_compilation": 54,
+    "hardware": "63/63",
+    "final_answers": 57,
+    "cases": 64,
+    "strict_pipeline": 54,
+    "mean_wall_ms": 1143.5343990742695
+  },
+  "github_published": false,
+  "huggingface_published": false,
+  "standalone_hardware": "1536/1536",
+  "huggingface_repository_created": true,
+  "huggingface_upload": "in progress"
+}
