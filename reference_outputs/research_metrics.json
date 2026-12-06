@@ -1,0 +1,2286 @@
+{
+  "archived_dir3": {
+    "cases": 64,
+    "compilation_exact": 32,
+    "valid_syntax": 49,
+    "trigger_emitted": 64,
+    "hardware_correct": 49,
+    "hardware_denominator": 49,
+    "end_to_end_correct": 39,
+    "strict_pipeline_correct": 32,
+    "mean_generated_tokens": 38.0,
+    "mean_input_tokens": 1031.875,
+    "mean_stage1_tokens": 37.0,
+    "mean_stage1_ms": 848.7232829938876,
+    "mean_stage2_ms": 274.86702568421606,
+    "mean_end_to_end_ms": 1123.5903086781036,
+    "forced_hex_end_to_end_correct": 39,
+    "mean_wall_ms": 1127.2634863998974,
+    "invalid_syntax": 15,
+    "valid_operand_errors": 17,
+    "valid_opcode_errors": 0,
+    "answer_correct_but_compilation_wrong": 7
+  },
+  "configurations": {
+    "gain_only_full": {
+      "cases": 64,
+      "compilation_exact": 32,
+      "valid_dsl": 49,
+      "hardware_correct": 49,
+      "end_to_end_correct": 39,
+      "strict_pipeline_correct": 32,
+      "mean_generated_tokens": 38.0,
+      "mean_wall_ms": 1115.2901797468076,
+      "controls": {
+        "gold_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 88.10546875,
+          "min_margin": 74.75,
+          "max_margin": 114.375
+        },
+        "counterfactual_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 91.861328125,
+          "min_margin": 72.125,
+          "max_margin": 112.625
+        },
+        "same_generated": {
+          "correct": 49,
+          "cases": 49,
+          "mean_margin": 87.27295918367346,
+          "min_margin": 75.125,
+          "max_margin": 114.375
+        },
+        "perturbed_generated": {
+          "correct": 49,
+          "cases": 49,
+          "mean_margin": 90.03316326530613,
+          "min_margin": 71.75,
+          "max_margin": 111.75
+        }
+      },
+      "changed_counterfactual_cases": 37,
+      "changed_counterfactual_both_correct": 37,
+      "details": [
+        {
+          "id": "A00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A02",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A03",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A04",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A08",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A10",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A13",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "A14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B00",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B01",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B02",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B03",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B08",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B12",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B13",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C01",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C02",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C03",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C06",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C07",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C09",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C12",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C13",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C16",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C17",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C18",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C19",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C20",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C21",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C22",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C23",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C24",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C25",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C26",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C27",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C28",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C29",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C30",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C31",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        }
+      ]
+    },
+    "restore128_full": {
+      "cases": 64,
+      "compilation_exact": 44,
+      "valid_dsl": 54,
+      "hardware_correct": 54,
+      "end_to_end_correct": 46,
+      "strict_pipeline_correct": 44,
+      "mean_generated_tokens": 38.0,
+      "mean_wall_ms": 1101.5892732830252,
+      "controls": {
+        "gold_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 81.240234375,
+          "min_margin": 65.25,
+          "max_margin": 108.125
+        },
+        "counterfactual_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 80.078125,
+          "min_margin": 64.125,
+          "max_margin": 100.75
+        },
+        "same_generated": {
+          "correct": 54,
+          "cases": 54,
+          "mean_margin": 79.96064814814815,
+          "min_margin": 65.25,
+          "max_margin": 108.125
+        },
+        "perturbed_generated": {
+          "correct": 54,
+          "cases": 54,
+          "mean_margin": 80.9699074074074,
+          "min_margin": 66.375,
+          "max_margin": 102.125
+        }
+      },
+      "changed_counterfactual_cases": 37,
+      "changed_counterfactual_both_correct": 37,
+      "details": [
+        {
+          "id": "A00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A03",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A08",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "A09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B03",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B12",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C00",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C01",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C03",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C06",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C07",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C09",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C12",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C15",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C16",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C17",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C18",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C19",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C20",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C21",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C22",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C23",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C24",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C25",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C26",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C27",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C28",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C29",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C30",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C31",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        }
+      ]
+    },
+    "restore224_full": {
+      "cases": 64,
+      "compilation_exact": 54,
+      "valid_dsl": 63,
+      "hardware_correct": 63,
+      "end_to_end_correct": 57,
+      "strict_pipeline_correct": 54,
+      "mean_generated_tokens": 38.0,
+      "mean_wall_ms": 1108.16856387828,
+      "controls": {
+        "gold_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 76.732421875,
+          "min_margin": 58.75,
+          "max_margin": 101.625
+        },
+        "counterfactual_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 77.431640625,
+          "min_margin": 62.375,
+          "max_margin": 98.875
+        },
+        "same_generated": {
+          "correct": 63,
+          "cases": 63,
+          "mean_margin": 76.36309523809524,
+          "min_margin": 58.75,
+          "max_margin": 101.625
+        },
+        "perturbed_generated": {
+          "correct": 63,
+          "cases": 63,
+          "mean_margin": 78.54166666666667,
+          "min_margin": 65.5,
+          "max_margin": 107.25
+        }
+      },
+      "changed_counterfactual_cases": 48,
+      "changed_counterfactual_both_correct": 48,
+      "details": [
+        {
+          "id": "A00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A03",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B01",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B03",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B12",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C03",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C09",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C16",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C17",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C18",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C19",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C20",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C21",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C22",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C23",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C24",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C25",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C26",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C27",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C28",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C29",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C30",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C31",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        }
+      ]
+    }
+  },
+  "diagnostic": {
+    "base_correct_compiled_wrong_cases": 28,
+    "max_nontrigger_bias_before": 0.0,
+    "max_nontrigger_energy_fraction_before": 0.0005986970500089228,
+    "mean_kl_base_to_original_compiled": 0.9189538509984102,
+    "mean_kl_base_to_patched": 0.18571100424924225,
+    "expected_top1_before": 1,
+    "expected_top1_after": 23,
+    "max_nontrigger_bias_after": 0.0,
+    "max_active_circuit_energy_fraction_after": 0.0005848418222740293
+  },
+  "standalone_regression": {
+    "correct": 1536,
+    "cases": 1536
+  },
+  "replay": {
+    "root": "/root/autodl-tmp/nl_isa_alu_dir3b/replay_1796378172244186452",
+    "metrics": {
+      "cases": 64,
+      "compilation_exact": 54,
+      "valid_dsl": 63,
+      "hardware_correct": 63,
+      "end_to_end_correct": 57,
+      "strict_pipeline_correct": 54,
+      "mean_generated_tokens": 38.0,
+      "mean_wall_ms": 1113.6302323866403,
+      "controls": {
+        "gold_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 76.732421875,
+          "min_margin": 58.75,
+          "max_margin": 101.625
+        },
+        "counterfactual_context": {
+          "correct": 64,
+          "cases": 64,
+          "mean_margin": 77.431640625,
+          "min_margin": 62.375,
+          "max_margin": 98.875
+        },
+        "same_generated": {
+          "correct": 63,
+          "cases": 63,
+          "mean_margin": 76.36309523809524,
+          "min_margin": 58.75,
+          "max_margin": 101.625
+        },
+        "perturbed_generated": {
+          "correct": 63,
+          "cases": 63,
+          "mean_margin": 78.54166666666667,
+          "min_margin": 65.5,
+          "max_margin": 107.25
+        }
+      },
+      "changed_counterfactual_cases": 48,
+      "changed_counterfactual_both_correct": 48,
+      "details": [
+        {
+          "id": "A00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A03",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "A15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B01",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B03",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "B04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B09",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B12",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "B13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "B15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C00",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C01",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C02",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C03",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C04",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C05",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C06",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C07",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C08",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C09",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": false
+        },
+        {
+          "id": "C10",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C11",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C12",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C13",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C14",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C15",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C16",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C17",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C18",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C19",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C20",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C21",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C22",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C23",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C24",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C25",
+          "exact": false,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C26",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C27",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C28",
+          "exact": false,
+          "valid": false,
+          "hardware_correct": false,
+          "answer_correct": false,
+          "strict_correct": false
+        },
+        {
+          "id": "C29",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C30",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        },
+        {
+          "id": "C31",
+          "exact": true,
+          "valid": true,
+          "hardware_correct": true,
+          "answer_correct": true,
+          "strict_correct": true
+        }
+      ]
+    },
+    "recipe": {
+      "checkpoint": "/root/autodl-tmp/in_weights_alu/ckpt",
+      "head_coefficient": 40,
+      "circuit_voltage": 0.00390625,
+      "restored_native_dimensions": 224,
+      "active_circuit_dimensions": 416,
+      "gradient_training": false,
+      "new_checkpoint_saved": false,
+      "model_type": "Qwen3_5ForCausalLM",
+      "params": 27147656704,
+      "peak_torch_cuda_allocated_bytes": 56894102528
+    },
+    "dsl_agreement": 64,
+    "answer_token_agreement": 64,
+    "standalone_regression": {
+      "correct": 1536,
+      "cases": 1536
+    }
+  }
+}

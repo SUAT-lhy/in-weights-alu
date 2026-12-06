@@ -1,0 +1,14 @@
+{
+  "model_id": "/root/autodl-tmp/in_weights_alu_release/ckpt",
+  "batch_size": 4,
+  "dtype": "bfloat16",
+  "torch": "2.12.1+cu130",
+  "transformers": "5.25.1",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "weight_edits_during_inference": 0,
+  "external_program_evaluation_during_inference": false,
+  "runtime_hooks": false,
+  "generation_cap": 96,
+  "stop_token": 283,
+  "stage2_full_context_rescan": true
+}

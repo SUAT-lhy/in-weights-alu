@@ -1,0 +1,40 @@
+{
+  "pipeline": {
+    "cases": 64,
+    "compilation_exact": 54,
+    "valid_dsl": 63,
+    "hardware_correct": 63,
+    "end_to_end_correct": 57,
+    "strict_pipeline_correct": 54,
+    "mean_generated_tokens": 38.0,
+    "mean_wall_ms": 1143.5343990742695,
+    "semantic_flip_pairs": 48,
+    "semantic_flip_both_correct": 48
+  },
+  "controls": {
+    "gold_context": {
+      "correct": 64,
+      "cases": 64,
+      "mean_hex_margin": 76.732421875,
+      "minimum_hex_margin": 58.75
+    },
+    "counterfactual_context": {
+      "correct": 64,
+      "cases": 64,
+      "mean_hex_margin": 77.431640625,
+      "minimum_hex_margin": 62.375
+    },
+    "same_generated": {
+      "correct": 63,
+      "cases": 63,
+      "mean_hex_margin": 76.36309523809524,
+      "minimum_hex_margin": 58.75
+    },
+    "perturbed_generated": {
+      "correct": 63,
+      "cases": 63,
+      "mean_hex_margin": 78.54166666666667,
+      "minimum_hex_margin": 65.5
+    }
+  }
+}
