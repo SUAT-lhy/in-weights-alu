@@ -48,6 +48,8 @@ The standalone hardware suite reports 1536/1536 correct programs: five fixed tap
 Use a CUDA environment with enough memory for the BF16 model and activations. A single 96 GB GPU matches the reference setup. Install the appropriate PyTorch CUDA wheel, then the dependencies:
 
 ```bash
+git clone https://github.com/SUAT-lhy/in-weights-alu.git
+cd in-weights-alu
 pip install -r requirements.txt
 export MODEL_ID=suat-lhy/in-weights-alu-27b
 export RUN_DIR="$PWD/run_local"
@@ -127,4 +129,4 @@ Base model: [Qwen/Qwen3.5-27B](https://huggingface.co/Qwen/Qwen3.5-27B), Apache-
 
 ## Release status
 
-See `RELEASE_STATUS.json` for the current checkpoint validation and publication state. Recorded research results and a newly verified export are identified separately until export verification completes. Repository source code does not include private credentials or compiler source.
+See `RELEASE_STATUS.json` for the current checkpoint validation and publication state. Recorded research results and the independently verified exported checkpoint are identified separately. The native reload and public-script validation are complete. Model upload completion is tracked separately in that status file. Repository source code does not include private credentials or compiler source.

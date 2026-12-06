@@ -12,9 +12,12 @@
     "strict_pipeline": 54,
     "mean_wall_ms": 1143.5343990742695
   },
-  "github_published": false,
+  "github_published": true,
   "huggingface_published": false,
   "standalone_hardware": "1536/1536",
   "huggingface_repository_created": true,
-  "huggingface_upload": "in progress"
+  "huggingface_upload": "resumed 2026-12-07, direct CAS data path with proxied Hub API",
+  "github_url": "https://github.com/SUAT-lhy/in-weights-alu",
+  "published_code_check": "Fresh public clone contains eval.py and score.py only. Offline scoring reproduces 54/64 exact and 57/64 final answers.",
+  "updated": "2026-12-07"
 }
